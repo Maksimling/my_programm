@@ -1,0 +1,11 @@
+timestamp;mac_address;ssid;security_level;security_type;encryption;vulnerabilities;recommendations;channel;signal_strength
+2025-12-15 15:58:37;d8:44:89:3a:fd:c3;Goodline-10;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;8;60
+2025-12-15 15:58:37;8c:ae:db:2e:9f:25;Goodline1;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;1;72
+2025-12-15 15:58:37;8c:ae:db:2e:9f:26;Goodline1-5GHZ;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;60;62
+2025-12-15 15:58:39;d8:44:89:3a:fd:c3;Goodline-10;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;8;60
+2025-12-15 15:58:39;8c:ae:db:2e:9f:25;Goodline1;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;1;72
+2025-12-15 15:58:39;8c:ae:db:2e:9f:26;Goodline1-5GHZ;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;60;62
+2025-12-15 15:58:41;d8:44:89:3a:fd:c3;Goodline-10;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;8;60
+2025-12-15 15:58:41;8c:ae:db:2e:9f:25;Goodline1;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;1;72
+2025-12-15 15:58:41;8c:ae:db:2e:9f:26;Goodline1-5GHZ;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;60;62
+2025-12-15 15:58:44;8c:ae:db:2e:9f:26;Goodline1-5GHZ;0;Неизвестно;CCMP;OPEN_NETWORK;Используйте VPN в публичных сетях;60;65

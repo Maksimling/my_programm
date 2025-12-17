@@ -1,0 +1,147 @@
+{
+  "start_time": "2025-12-15 15:58:34",
+  "target_macs": [],
+  "scan_interval": 2,
+  "scans": [
+    {
+      "timestamp": "2025-12-15 15:58:37",
+      "scan_number": 1,
+      "total_networks": 3,
+      "targets": {},
+      "security_stats": {
+        "wpa3": 0,
+        "wpa2": 0,
+        "wpa": 0,
+        "wep": 0,
+        "open": 0,
+        "hidden": 0
+      },
+      "hidden_networks_count": 0,
+      "all_networks": [
+        {
+          "ssid": "Goodline-10",
+          "mac_count": 1,
+          "signal_avg": "60",
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1",
+          "mac_count": 1,
+          "signal_avg": "72",
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1-5GHZ",
+          "mac_count": 1,
+          "signal_avg": "62",
+          "security": "Неизвестно"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-12-15 15:58:39",
+      "scan_number": 2,
+      "total_networks": 3,
+      "targets": {},
+      "security_stats": {
+        "wpa3": 0,
+        "wpa2": 0,
+        "wpa": 0,
+        "wep": 0,
+        "open": 0,
+        "hidden": 0
+      },
+      "hidden_networks_count": 0,
+      "all_networks": [
+        {
+          "ssid": "Goodline-10",
+          "mac_count": 1,
+          "signal_avg": "60",
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1",
+          "mac_count": 1,
+          "signal_avg": "72",
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1-5GHZ",
+          "mac_count": 1,
+          "signal_avg": "62",
+          "security": "Неизвестно"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-12-15 15:58:41",
+      "scan_number": 3,
+      "total_networks": 3,
+      "targets": {},
+      "security_stats": {
+        "wpa3": 0,
+        "wpa2": 0,
+        "wpa": 0,
+        "wep": 0,
+        "open": 0,
+        "hidden": 0
+      },
+      "hidden_networks_count": 0,
+      "all_networks": [
+        {
+          "ssid": "Goodline-10",
+          "mac_count": 1,
+          "signal_avg": "60",
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1",
+          "mac_count": 1,
+          "signal_avg": "72",
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1-5GHZ",
+          "mac_count": 1,
+          "signal_avg": "62",
+          "security": "Неизвестно"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-12-15 15:58:44",
+      "scan_number": 4,
+      "total_networks": 3,
+      "targets": {},
+      "security_stats": {
+        "wpa3": 0,
+        "wpa2": 0,
+        "wpa": 0,
+        "wep": 0,
+        "open": 0,
+        "hidden": 0
+      },
+      "hidden_networks_count": 0,
+      "all_networks": [
+        {
+          "ssid": "Goodline-10",
+          "mac_count": 0,
+          "signal_avg": null,
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1",
+          "mac_count": 0,
+          "signal_avg": null,
+          "security": "Неизвестно"
+        },
+        {
+          "ssid": "Goodline1-5GHZ",
+          "mac_count": 1,
+          "signal_avg": "65",
+          "security": "Неизвестно"
+        }
+      ]
+    }
+  ]
+}

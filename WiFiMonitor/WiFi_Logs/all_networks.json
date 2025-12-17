@@ -1,0 +1,47 @@
+{
+  "d8:44:89:3a:fd:c3": {
+    "first_seen": "2025-12-15 15:58:37",
+    "last_seen": "2025-12-15 15:58:41",
+    "ssid": "Goodline-10",
+    "times_seen": 3,
+    "max_signal": "60",
+    "security_type": "Неизвестно",
+    "encryption": "CCMP",
+    "channels_seen": [
+      "8"
+    ],
+    "radio_types": [
+      "802.11ac"
+    ]
+  },
+  "8c:ae:db:2e:9f:25": {
+    "first_seen": "2025-12-15 15:58:37",
+    "last_seen": "2025-12-15 15:58:41",
+    "ssid": "Goodline1",
+    "times_seen": 3,
+    "max_signal": "72",
+    "security_type": "Неизвестно",
+    "encryption": "CCMP",
+    "channels_seen": [
+      "1"
+    ],
+    "radio_types": [
+      "802.11ax"
+    ]
+  },
+  "8c:ae:db:2e:9f:26": {
+    "first_seen": "2025-12-15 15:58:37",
+    "last_seen": "2025-12-15 15:58:44",
+    "ssid": "Goodline1-5GHZ",
+    "times_seen": 4,
+    "max_signal": "65",
+    "security_type": "Неизвестно",
+    "encryption": "CCMP",
+    "channels_seen": [
+      "60"
+    ],
+    "radio_types": [
+      "802.11ax"
+    ]
+  }
+}

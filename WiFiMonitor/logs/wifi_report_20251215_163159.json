@@ -1,0 +1,502 @@
+{
+  "timestamp": "2025-12-15T16:32:00.851344",
+  "total_networks": 14,
+  "networks": [
+    {
+      "ssid": "Goodline-10",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "00:ad:24:e5:10:d2",
+      "signal": 10,
+      "channel": 11
+    },
+    {
+      "ssid": "GoodLine-8608",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "48:ee:0c:c3:bc:42",
+      "signal": 16,
+      "channel": 12
+    },
+    {
+      "ssid": "[СКРЫТАЯ]",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "82:af:ca:21:80:aa",
+      "signal": 16,
+      "channel": 6
+    },
+    {
+      "ssid": "GoodLine_7",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "10:fe:ed:79:4e:0e",
+      "signal": 18,
+      "channel": 6
+    },
+    {
+      "ssid": "HUAWEI-J1B2H7",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "bc:7f:7b:19:62:dc",
+      "signal": 14,
+      "channel": 6
+    },
+    {
+      "ssid": "DIR-825-e804",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "18:0f:76:9f:e8:07",
+      "signal": 14,
+      "channel": 1
+    },
+    {
+      "ssid": "goodline11a-6",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "f8:f0:82:c1:b5:1d",
+      "signal": 14,
+      "channel": 1
+    },
+    {
+      "ssid": "Goodline4",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "f8:f0:82:7f:0a:9e",
+      "signal": 29,
+      "channel": 1
+    },
+    {
+      "ssid": "Goodline5-5G",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "f8:f0:82:fa:31:f7",
+      "signal": 18,
+      "channel": 56
+    },
+    {
+      "ssid": "Goodline1",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "8c:ae:db:2e:9f:25",
+      "signal": 85,
+      "channel": 1
+    },
+    {
+      "ssid": "Goodline-10_5G",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "d8:44:89:3a:fd:c5",
+      "signal": 22,
+      "channel": 36
+    },
+    {
+      "ssid": "Goodline5",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "f8:f0:82:fa:31:f6",
+      "signal": 31,
+      "channel": 1
+    },
+    {
+      "ssid": "Goodline-46",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "8c:ae:db:33:c3:c5",
+      "signal": 33,
+      "channel": 3
+    },
+    {
+      "ssid": "Goodline1-5GHZ",
+      "bssid_count": 1,
+      "authentication": "Неизвестно",
+      "encryption": "CCMP",
+      "mac": "8c:ae:db:2e:9f:26",
+      "signal": 60,
+      "channel": 60
+    }
+  ],
+  "security_analysis": {
+    "networks": [
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 4,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 10,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "00:ad:24:e5:10:d2",
+        "ssid": "Goodline-10",
+        "signal": 10
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 6,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 16,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "48:ee:0c:c3:bc:42",
+        "ssid": "GoodLine-8608",
+        "signal": 16
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [
+          "HIDDEN"
+        ],
+        "recommendations": [
+          "🔒 Регулярно обновляйте прошивку роутера",
+          "⚙️ Отключите WPS если не используется",
+          "📡 Используйте сложный пароль 12+ символов",
+          "Не полагаться на скрытие SSID как на защиту"
+        ],
+        "risk_score": 6,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 16,
+          "security_recommendations": [
+            "🔒 Регулярно обновляйте прошивку роутера",
+            "⚙️ Отключите WPS если не используется",
+            "📡 Используйте сложный пароль 12+ символов",
+            "Не полагаться на скрытие SSID как на защиту"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "82:af:ca:21:80:aa",
+        "ssid": "[СКРЫТАЯ]",
+        "signal": 16
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 7,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 18,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "10:fe:ed:79:4e:0e",
+        "ssid": "GoodLine_7",
+        "signal": 18
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [
+          "DEFAULT_SSID"
+        ],
+        "recommendations": [
+          "🔒 Регулярно обновляйте прошивку роутера",
+          "📡 Используйте сложный пароль 12+ символов",
+          "⚙️ Отключите WPS если не используется",
+          "Сменить SSID с заводского"
+        ],
+        "risk_score": 6,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 14,
+          "security_recommendations": [
+            "🔒 Регулярно обновляйте прошивку роутера",
+            "📡 Используйте сложный пароль 12+ символов",
+            "⚙️ Отключите WPS если не используется",
+            "Сменить SSID с заводского"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "bc:7f:7b:19:62:dc",
+        "ssid": "HUAWEI-J1B2H7",
+        "signal": 14
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 5,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 14,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "18:0f:76:9f:e8:07",
+        "ssid": "DIR-825-e804",
+        "signal": 14
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 5,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 14,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "f8:f0:82:c1:b5:1d",
+        "ssid": "goodline11a-6",
+        "signal": 14
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 11,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 29,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "f8:f0:82:7f:0a:9e",
+        "ssid": "Goodline4",
+        "signal": 29
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 7,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 18,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "f8:f0:82:fa:31:f7",
+        "ssid": "Goodline5-5G",
+        "signal": 18
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 34,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 85,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "НИЗКИЙ"
+        },
+        "mac": "8c:ae:db:2e:9f:25",
+        "ssid": "Goodline1",
+        "signal": 85
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 8,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 22,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "d8:44:89:3a:fd:c5",
+        "ssid": "Goodline-10_5G",
+        "signal": 22
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 12,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 31,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "f8:f0:82:fa:31:f6",
+        "ssid": "Goodline5",
+        "signal": 31
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 13,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 33,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "МИНИМАЛЬНЫЙ"
+        },
+        "mac": "8c:ae:db:33:c3:c5",
+        "ssid": "Goodline-46",
+        "signal": 33
+      },
+      {
+        "type": "WPA2/AES",
+        "level": 4,
+        "icon": "[✅ SECURE]",
+        "vulnerabilities": [],
+        "recommendations": [
+          "✅ Сеть относительно безопасна",
+          "✔️ Рекомендуется использовать WPA3 если доступно"
+        ],
+        "risk_score": 24,
+        "details": {
+          "authentication": "НЕИЗВЕСТНО",
+          "encryption": "CCMP",
+          "signal_strength": 60,
+          "security_recommendations": [
+            "✅ Сеть относительно безопасна",
+            "✔️ Рекомендуется использовать WPA3 если доступно"
+          ],
+          "risk_level": "НИЗКИЙ"
+        },
+        "mac": "8c:ae:db:2e:9f:26",
+        "ssid": "Goodline1-5GHZ",
+        "signal": 60
+      }
+    ],
+    "statistics": {
+      "WPA2/AES": 14
+    },
+    "vulnerable_count": 2,
+    "avg_risk_score": 10.571428571428571,
+    "summary": {
+      "total": 14,
+      "secure": 14,
+      "risky": 0,
+      "critical": 0
+    }
+  },
+  "statistics": {
+    "by_security": {
+      "WPA2/AES": 14
+    },
+    "vulnerable": 2,
+    "avg_risk": 10.571428571428571
+  }
+}
